@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039639794591",
+    "project_id": "innovtech-p6csqu",
+    "storage_bucket": "innovtech-p6csqu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039639794591:android:942779548cccbc1410e3aa",
+        "android_client_info": {
+          "package_name": "com.mycompany.innovtech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwgJfUdraGUM4dIgc1sJEe2Ud7cqkfpJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
